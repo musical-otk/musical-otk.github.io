@@ -217,6 +217,156 @@
       "time": "18:00",
       "HATSHEPSUT": "신의정",
       "AMUN": "유소리"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "20:00",
+      "HATSHEPSUT": "최수진",
+      "AMUN": "유소리"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "16:00",
+      "HATSHEPSUT": "이효은",
+      "AMUN": "최수현"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "20:00",
+      "HATSHEPSUT": "제이민",
+      "AMUN": "박소은"
+    },
+    {
+      "date": "2027-01-16",
+      "time": "15:00",
+      "HATSHEPSUT": "이효은",
+      "AMUN": "여은"
+    },
+    {
+      "date": "2027-01-16",
+      "time": "19:00",
+      "HATSHEPSUT": "최수진",
+      "AMUN": "최수현"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "14:00",
+      "HATSHEPSUT": "신의정",
+      "AMUN": "유소리"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "18:00",
+      "HATSHEPSUT": "전성민",
+      "AMUN": "박소은"
+    },
+    {
+      "date": "2027-01-19",
+      "time": "20:00",
+      "HATSHEPSUT": "제이민",
+      "AMUN": "최수현"
+    },
+    {
+      "date": "2027-01-20",
+      "time": "16:00",
+      "HATSHEPSUT": "전성민",
+      "AMUN": "유소리"
+    },
+    {
+      "date": "2027-01-20",
+      "time": "20:00",
+      "HATSHEPSUT": "이효은",
+      "AMUN": "여은"
+    },
+    {
+      "date": "2027-01-21",
+      "time": "20:00",
+      "HATSHEPSUT": "전성민",
+      "AMUN": "여은"
+    },
+    {
+      "date": "2027-01-22",
+      "time": "20:00",
+      "HATSHEPSUT": "이효은",
+      "AMUN": "박소은"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "15:00",
+      "HATSHEPSUT": "신의정",
+      "AMUN": "최수현"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "19:00",
+      "HATSHEPSUT": "전성민",
+      "AMUN": "박소은"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "14:00",
+      "HATSHEPSUT": "제이민",
+      "AMUN": "유소리"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "18:00",
+      "HATSHEPSUT": "최수진",
+      "AMUN": "여은"
+    },
+    {
+      "date": "2027-01-26",
+      "time": "20:00",
+      "HATSHEPSUT": "신의정",
+      "AMUN": "유소리"
+    },
+    {
+      "date": "2027-01-27",
+      "time": "16:00",
+      "HATSHEPSUT": "최수진",
+      "AMUN": "박소은"
+    },
+    {
+      "date": "2027-01-27",
+      "time": "20:00",
+      "HATSHEPSUT": "제이민",
+      "AMUN": "여은"
+    },
+    {
+      "date": "2027-01-28",
+      "time": "20:00",
+      "HATSHEPSUT": "신의정",
+      "AMUN": "최수현"
+    },
+    {
+      "date": "2027-01-29",
+      "time": "20:00",
+      "HATSHEPSUT": "최수진",
+      "AMUN": "여은"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "15:00",
+      "HATSHEPSUT": "제이민",
+      "AMUN": "박소은"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "19:00",
+      "HATSHEPSUT": "이효은",
+      "AMUN": "유소리"
+    },
+    {
+      "date": "2027-01-31",
+      "time": "14:00",
+      "HATSHEPSUT": "최수진",
+      "AMUN": "최수현"
+    },
+    {
+      "date": "2027-01-31",
+      "time": "18:00",
+      "HATSHEPSUT": "신의정",
+      "AMUN": "박소은"
     }
   ],
   "events": [
@@ -276,12 +426,20 @@
       "url": "https://x.com/gleam__company/status/2122283601350009226"
     },
     {
-      "name": "크리스마스 기념 커튼콜위크",
+      "name": "WELCOME BACK EGYPT 쿠폰팩 증정 위크",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-27",
+      "color": "#C9A227",
+      "description": "매표소 유료 티켓 수령 시 1매당 쿠폰팩 1세트",
+      "url": "https://x.com/gleam__company/status/2129803131123126440"
+    },
+    {
+      "name": "크리스마스 기념 커튼콜 위크",
       "startDate": "2026-12-24",
       "endDate": "2026-12-27",
       "color": "#C9A227",
-      "description": "상세 추후 공지",
-      "url": "https://x.com/gleam__company/status/2125409145235161198"
+      "description": "커튼콜 촬영 가능(플래시 없이 사진·영상) · 커튼콜 후 당일 캐스트와 스페셜 크리스마스 캐롤",
+      "url": "https://x.com/gleam__company/status/2129803151457083618"
     },
     {
       "name": "더블 적립 위크",
@@ -322,6 +480,14 @@
       "color": "#C9A227",
       "description": "상세 추후 공지",
       "url": "https://x.com/gleam__company/status/2125409145235161198"
+    },
+    {
+      "name": "스페셜 데이",
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-15",
+      "color": "#C9A227",
+      "description": "20:00 회차, 별도 오픈 예정 · 캐스팅 추후 공개",
+      "url": "https://x.com/gleam__company/status/2129818185478348880"
     }
   ]
 }
