@@ -446,40 +446,104 @@
       "startDate": "2026-12-29",
       "endDate": "2027-01-03",
       "color": "#C9A227",
-      "description": "상세 추후 공지",
-      "url": "https://x.com/gleam__company/status/2125409145235161198"
+      "description": "MD부스에서 유료 티켓 1매당 재관람 카드 도장 2개 날인",
+      "url": "https://x.com/gleam__company/status/2130603403294515250"
     },
     {
       "name": "새해맞이 이집트 스카라베 부적 증정",
       "startDate": "2026-12-29",
       "endDate": "2027-01-03",
       "color": "#C9A227",
-      "description": "상세 추후 공지",
-      "url": "https://x.com/gleam__company/status/2125409145235161198"
+      "description": "매표소 티켓 수령 시 유료 티켓 1매당 당일 캐스트 스카라베 부적 1세트(2매)",
+      "url": "https://x.com/gleam__company/status/2130603440565113222"
     },
     {
-      "name": "스페셜 커튼콜",
+      "name": "스페셜 커튼콜 위크",
       "startDate": "2027-01-05",
+      "endDate": "2027-01-05",
+      "color": "#C9A227",
+      "times": [
+        "20:00"
+      ],
+      "description": "M19. 겨눈다 · 플래시 없이 사진·영상 촬영 가능",
+      "url": "https://x.com/gleam__company/status/2130603491206762538"
+    },
+    {
+      "name": "스페셜 커튼콜 위크",
+      "startDate": "2027-01-06",
       "endDate": "2027-01-06",
       "color": "#C9A227",
-      "description": "상세 추후 공지",
-      "url": "https://x.com/gleam__company/status/2125409145235161198"
+      "times": [
+        "16:00"
+      ],
+      "description": "M19. 겨눈다 · 플래시 없이 사진·영상 촬영 가능",
+      "url": "https://x.com/gleam__company/status/2130603491206762538"
+    },
+    {
+      "name": "스페셜 커튼콜 위크",
+      "startDate": "2027-01-06",
+      "endDate": "2027-01-06",
+      "color": "#C9A227",
+      "times": [
+        "20:00"
+      ],
+      "description": "M19. 겨눈다 · 플래시 없이 사진·영상 촬영 가능",
+      "url": "https://x.com/gleam__company/status/2130603491206762538"
     },
     {
       "name": "이드 알 밀라드(이집트의 성탄절)",
       "startDate": "2027-01-07",
       "endDate": "2027-01-07",
       "color": "#C9A227",
-      "description": "상세 추후 공지",
-      "url": "https://x.com/gleam__company/status/2125409145235161198"
+      "times": [
+        "20:00"
+      ],
+      "description": "시크릿 캐스트 · 커튼콜 후 M23. 무엇이 있더라도 싱어롱(촬영 불가) · 퇴장 시 버터 쿠키 증정",
+      "url": "https://x.com/gleam__company/status/2130603542310457624"
     },
     {
-      "name": "스페셜 커튼콜",
+      "name": "스페셜 커튼콜 위크",
       "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "color": "#C9A227",
+      "times": [
+        "15:00"
+      ],
+      "description": "M6. 거래 · 플래시 없이 사진·영상 촬영 가능",
+      "url": "https://x.com/gleam__company/status/2130603491206762538"
+    },
+    {
+      "name": "스페셜 커튼콜 위크",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "color": "#C9A227",
+      "times": [
+        "19:00"
+      ],
+      "description": "M6. 거래 · 플래시 없이 사진·영상 촬영 가능",
+      "url": "https://x.com/gleam__company/status/2130603491206762538"
+    },
+    {
+      "name": "스페셜 커튼콜 위크",
+      "startDate": "2027-01-10",
       "endDate": "2027-01-10",
       "color": "#C9A227",
-      "description": "상세 추후 공지",
-      "url": "https://x.com/gleam__company/status/2125409145235161198"
+      "times": [
+        "14:00"
+      ],
+      "description": "M19. 겨눈다 · 플래시 없이 사진·영상 촬영 가능",
+      "url": "https://x.com/gleam__company/status/2130603491206762538"
+    },
+    {
+      "name": "스페셜 커튼콜 위크",
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "color": "#C9A227",
+      "times": [
+        "18:00"
+      ],
+      "description": "M6. 거래 · 플래시 없이 사진·영상 촬영 가능",
+      "url": "https://x.com/gleam__company/status/2130603491206762538"
     },
     {
       "name": "스페셜 데이",
