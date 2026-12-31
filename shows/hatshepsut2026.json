@@ -33,7 +33,43 @@
       "label": "하트셉수트"
     },
     {
+      "key": "HATSHEPSUT2",
+      "label": "하트셉수트"
+    },
+    {
+      "key": "HATSHEPSUT3",
+      "label": "하트셉수트"
+    },
+    {
+      "key": "HATSHEPSUT4",
+      "label": "하트셉수트"
+    },
+    {
+      "key": "HATSHEPSUT5",
+      "label": "하트셉수트"
+    },
+    {
       "key": "AMUN",
+      "label": "아문"
+    },
+    {
+      "key": "AMUN2",
+      "label": "아문"
+    },
+    {
+      "key": "AMUN3",
+      "label": "아문"
+    },
+    {
+      "key": "AMUN4",
+      "label": "아문"
+    },
+    {
+      "key": "AMUN5",
+      "label": "아문"
+    },
+    {
+      "key": "AMUN6",
       "label": "아문"
     }
   ],
@@ -235,6 +271,25 @@
       "time": "20:00",
       "HATSHEPSUT": "제이민",
       "AMUN": "박소은"
+    },
+    {
+      "date": "2027-01-14",
+      "time": "20:00",
+      "AMUN": "여은",
+      "AMUN2": "주다온",
+      "AMUN3": "장보람",
+      "AMUN4": "최수현",
+      "AMUN5": "유소리",
+      "AMUN6": "박소은"
+    },
+    {
+      "date": "2027-01-15",
+      "time": "20:00",
+      "HATSHEPSUT": "신의정",
+      "HATSHEPSUT2": "최수진",
+      "HATSHEPSUT3": "전성민",
+      "HATSHEPSUT4": "제이민",
+      "HATSHEPSUT5": "이효은"
     },
     {
       "date": "2027-01-16",
